@@ -1,0 +1,9 @@
+kind: GptComponentMetadata
+displayName: Management Agent
+instructions:
+gptCapabilities:
+  webBrowsing: true
+
+aISettings:
+  model:
+    modelNameHint: GPT5Chat
