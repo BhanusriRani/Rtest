@@ -6,7 +6,43 @@
   <language>1033</language>
   <name>Management Agent</name>
   <runtimeprovider>0</runtimeprovider>
-  <synchronizationstatus>{"lastFinishedPublishOperation":{"$kind":"PublishResultDetails","operationStart":"2026-02-02T11:27:01.571176Z","operationEnd":"2026-02-02T11:27:16.0459901Z","status":"Succeeded"},"contentVersion":2,"$kind":"BotSynchronizationDetails","lastPublishedDetails":{"$kind":"SuccessfulPublishResultDetails","authenticationMode":"Integrated"},"lastPublishedOnUtc":"2026-02-02T11:27:10.9826815","currentSynchronizationState":{"$kind":"SynchronizationState","botRegistration":{"$kind":"BotRegistrationDetails","botRegistrationIdConsumptionTime":"2026-02-02T05:34:59Z","applicationId":"1c108013-f99e-4fb1-91db-3f60f83ebb5a","isAppAvailableInTenant":true},"provisioningStatus":"Provisioned","state":"Synchronizing","channels":[{"$kind":"SynchronizedChannel","channelName":"MsTeams"},{"$kind":"SynchronizedChannel","channelName":"Microsoft365Copilot"}]},"lastSynchronizedOnUtc":"2026-02-02T11:25:48.3132469Z"}</synchronizationstatus>
+  <synchronizationstatus>{
+  "$kind": "BotSynchronizationDetails",
+  "contentVersion": 2,
+  "lastFinishedPublishOperation": {
+    "$kind": "PublishResultDetails",
+    "operationStart": "2026-02-02T15:15:42.5585079Z",
+    "operationEnd": "2026-02-02T15:16:09.7835515Z",
+    "status": "Succeeded"
+  },
+  "lastPublishedDetails": {
+    "$kind": "SuccessfulPublishResultDetails",
+    "authenticationMode": "Integrated"
+  },
+  "lastPublishedOnUtc": "2026-02-02T15:16:05.3875507",
+  "currentSynchronizationState": {
+    "$kind": "SynchronizationState",
+    "botRegistration": {
+      "$kind": "BotRegistrationDetails",
+      "botRegistrationIdConsumptionTime": "2026-02-02T05:34:59Z",
+      "applicationId": "1c108013-f99e-4fb1-91db-3f60f83ebb5a",
+      "isAppAvailableInTenant": true
+    },
+    "provisioningStatus": "Provisioned",
+    "state": "Synchronized",
+    "channels": [
+      {
+        "$kind": "SynchronizedChannel",
+        "channelName": "MsTeams"
+      },
+      {
+        "$kind": "SynchronizedChannel",
+        "channelName": "Microsoft365Copilot"
+      }
+    ]
+  },
+  "lastSynchronizedOnUtc": "2026-02-02T15:16:41.8765051Z"
+}</synchronizationstatus>
   <template>default-2.1.0</template>
   <timezoneruleversionnumber>4</timezoneruleversionnumber>
 </bot>
