@@ -1,0 +1,11 @@
+<botcomponent schemaname="copilots_header_ea3ff.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Management Agent</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Management Agent</name>
+  <parentbotid>
+    <schemaname>copilots_header_ea3ff</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
